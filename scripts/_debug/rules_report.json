@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2026-02-28T12:09:43.093Z",
+  "summary": {
+    "errors": 0,
+    "warnings": 78,
+    "groups": 19,
+    "singleChoiceGroups": 0
+  },
+  "errors": [],
+  "warnings": [
+    "strength.strong[0] missing tags (quality metadata recommended)",
+    "strength.strong[1] missing tags (quality metadata recommended)",
+    "strength.strong[2] missing tags (quality metadata recommended)",
+    "strength.strong[3] missing tags (quality metadata recommended)",
+    "strength.weak[0] missing tags (quality metadata recommended)",
+    "strength.weak[1] missing tags (quality metadata recommended)",
+    "strength.weak[2] missing tags (quality metadata recommended)",
+    "strength.weak[3] missing tags (quality metadata recommended)",
+    "elementDominant.목[0] missing tags (quality metadata recommended)",
+    "elementDominant.목[1] missing tags (quality metadata recommended)",
+    "elementDominant.목[2] missing tags (quality metadata recommended)",
+    "elementDominant.화[0] missing tags (quality metadata recommended)",
+    "elementDominant.화[1] missing tags (quality metadata recommended)",
+    "elementDominant.화[2] missing tags (quality metadata recommended)",
+    "elementDominant.토[0] missing tags (quality metadata recommended)",
+    "elementDominant.토[1] missing tags (quality metadata recommended)",
+    "elementDominant.토[2] missing tags (quality metadata recommended)",
+    "elementDominant.금[0] missing tags (quality metadata recommended)",
+    "elementDominant.금[1] missing tags (quality metadata recommended)",
+    "elementDominant.금[2] missing tags (quality metadata recommended)",
+    "elementDominant.수[0] missing tags (quality metadata recommended)",
+    "elementDominant.수[1] missing tags (quality metadata recommended)",
+    "elementDominant.수[2] missing tags (quality metadata recommended)",
+    "elementLack.목[0] missing tags (quality metadata recommended)",
+    "elementLack.목[1] missing tags (quality metadata recommended)",
+    "elementLack.목[2] missing tags (quality metadata recommended)",
+    "elementLack.화[0] missing tags (quality metadata recommended)",
+    "elementLack.화[1] missing tags (quality metadata recommended)",
+    "elementLack.화[2] missing tags (quality metadata recommended)",
+    "elementLack.토[0] missing tags (quality metadata recommended)",
+    "elementLack.토[1] missing tags (quality metadata recommended)",
+    "elementLack.토[2] missing tags (quality metadata recommended)",
+    "elementLack.금[0] missing tags (quality metadata recommended)",
+    "elementLack.금[1] missing tags (quality metadata recommended)",
+    "elementLack.금[2] missing tags (quality metadata recommended)",
+    "elementLack.수[0] missing tags (quality metadata recommended)",
+    "elementLack.수[1] missing tags (quality metadata recommended)",
+    "elementLack.수[2] missing tags (quality metadata recommended)",
+    "elementBalance.balanced[0] missing tags (quality metadata recommended)",
+    "elementBalance.balanced[1] missing tags (quality metadata recommended)",
+    "elementBalance.balanced[2] missing tags (quality metadata recommended)",
+    "elementBalance.skewed[0] missing tags (quality metadata recommended)",
+    "elementBalance.skewed[1] missing tags (quality metadata recommended)",
+    "elementBalance.skewed[2] missing tags (quality metadata recommended)",
+    "tenGodGroup.관성[0] missing tags (quality metadata recommended)",
+    "tenGodGroup.관성[1] missing tags (quality metadata recommended)",
+    "tenGodGroup.관성[2] missing tags (quality metadata recommended)",
+    "tenGodGroup.재성[0] missing tags (quality metadata recommended)",
+    "tenGodGroup.재성[1] missing tags (quality metadata recommended)",
+    "tenGodGroup.재성[2] missing tags (quality metadata recommended)",
+    "tenGodGroup.식상[0] missing tags (quality metadata recommended)",
+    "tenGodGroup.식상[1] missing tags (quality metadata recommended)",
+    "tenGodGroup.식상[2] missing tags (quality metadata recommended)",
+    "tenGodGroup.비겁[0] missing tags (quality metadata recommended)",
+    "tenGodGroup.비겁[1] missing tags (quality metadata recommended)",
+    "tenGodGroup.비겁[2] missing tags (quality metadata recommended)",
+    "tenGodGroup.인성[0] missing tags (quality metadata recommended)",
+    "tenGodGroup.인성[1] missing tags (quality metadata recommended)",
+    "tenGodGroup.인성[2] missing tags (quality metadata recommended)"
+  ],
+  "duplicateGroups": [],
+  "conflictCandidates": [
+    {
+      "conditionKey": "strength.strong",
+      "sections": [
+        "관계",
+        "요약",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group strength.strong"
+    },
+    {
+      "conditionKey": "strength.weak",
+      "sections": [
+        "성향",
+        "요약",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group strength.weak"
+    },
+    {
+      "conditionKey": "elementDominant.목",
+      "sections": [
+        "성향",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementDominant.목"
+    },
+    {
+      "conditionKey": "elementDominant.화",
+      "sections": [
+        "관계",
+        "성향",
+        "일/학업"
+      ],
+      "message": "Multiple sections in same condition group elementDominant.화"
+    },
+    {
+      "conditionKey": "elementDominant.토",
+      "sections": [
+        "관계",
+        "성향",
+        "일/학업"
+      ],
+      "message": "Multiple sections in same condition group elementDominant.토"
+    },
+    {
+      "conditionKey": "elementDominant.금",
+      "sections": [
+        "성향",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementDominant.금"
+    },
+    {
+      "conditionKey": "elementDominant.수",
+      "sections": [
+        "성향",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementDominant.수"
+    },
+    {
+      "conditionKey": "elementLack.목",
+      "sections": [
+        "성향",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementLack.목"
+    },
+    {
+      "conditionKey": "elementLack.화",
+      "sections": [
+        "관계",
+        "성향",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementLack.화"
+    },
+    {
+      "conditionKey": "elementLack.토",
+      "sections": [
+        "관계",
+        "요약",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementLack.토"
+    },
+    {
+      "conditionKey": "elementLack.금",
+      "sections": [
+        "성향",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementLack.금"
+    },
+    {
+      "conditionKey": "elementLack.수",
+      "sections": [
+        "관계",
+        "성향",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementLack.수"
+    },
+    {
+      "conditionKey": "elementBalance.balanced",
+      "sections": [
+        "관계",
+        "요약",
+        "일/학업"
+      ],
+      "message": "Multiple sections in same condition group elementBalance.balanced"
+    },
+    {
+      "conditionKey": "elementBalance.skewed",
+      "sections": [
+        "요약",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group elementBalance.skewed"
+    },
+    {
+      "conditionKey": "tenGodGroup.관성",
+      "sections": [
+        "운세",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group tenGodGroup.관성"
+    },
+    {
+      "conditionKey": "tenGodGroup.재성",
+      "sections": [
+        "관계",
+        "일/학업",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group tenGodGroup.재성"
+    },
+    {
+      "conditionKey": "tenGodGroup.식상",
+      "sections": [
+        "관계",
+        "성향",
+        "일/학업"
+      ],
+      "message": "Multiple sections in same condition group tenGodGroup.식상"
+    },
+    {
+      "conditionKey": "tenGodGroup.비겁",
+      "sections": [
+        "관계",
+        "성향",
+        "조언"
+      ],
+      "message": "Multiple sections in same condition group tenGodGroup.비겁"
+    },
+    {
+      "conditionKey": "tenGodGroup.인성",
+      "sections": [
+        "성향",
+        "운세",
+        "일/학업"
+      ],
+      "message": "Multiple sections in same condition group tenGodGroup.인성"
+    }
+  ],
+  "singleChoiceGroups": []
+}
